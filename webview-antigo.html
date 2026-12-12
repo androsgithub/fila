@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Fila</title>
+    <!-- O APK abre esta página quando o WebView do Android é antigo demais para o Fila (Capacitor: minWebViewVersion). -->
+    <style>
+      :root { color-scheme: light dark; }
+      body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box;
+        font: 15px/1.5 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: #ffffff; color: #18181b; }
+      .box { max-width: 340px; text-align: center; }
+      svg { width: 56px; height: 56px; }
+      h1 { font-size: 20px; margin: 16px 0 8px; }
+      p { margin: 0 0 12px; color: #52525b; }
+      a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; margin-top: 8px;
+        border-radius: 10px; background: #2563eb; color: #fff; text-decoration: none; font-weight: 600; }
+      @media (prefers-color-scheme: dark) { body { background: #101012; color: #fafafa; } p { color: #a1a1aa; } }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#2563eb"/><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2"><path d="M12 17l3.5 3.5L22 13"/><path d="M27 17h9M12 27h24M12 34h16" opacity=".55"/></g></svg>
+      <h1>Falta atualizar o Android</h1>
+      <p>O Fila precisa de uma versão mais nova do <b>Android System WebView</b>, o componente que mostra apps como este.</p>
+      <p>Atualize-o na Play Store e abra o Fila de novo.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.google.android.webview">Abrir na Play Store</a>
+    </div>
+  </body>
+</html>

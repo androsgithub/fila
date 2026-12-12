@@ -1,0 +1,16 @@
+{
+  "web": {
+    "versao": "2026.12.12.1344",
+    "nativo": "62757b3def96a31a",
+    "zip": "web-2026.12.12.1344.zip",
+    "sha256": "3808b7c8f8e596b62597429f2777f65be69e24576c4a37a4a9ead216eece578b",
+    "tamanho": 824635
+  },
+  "apk": {
+    "versao": "2026.12.12.1344",
+    "nativo": "62757b3def96a31a",
+    "url": "https://github.com/androsgithub/fila/releases/download/v2026.12.12.1344/Fila.apk",
+    "sha256": "622f95eebfc3b9e52aeddc77af2872982821c158f2d48c91a98e141dd4784dc9",
+    "tamanho": 5236560
+  }
+}
