@@ -1,10 +1,10 @@
 {
   "web": {
-    "versao": "2026.12.12.1828",
+    "versao": "2026.12.12.1931",
     "nativo": "62757b3def96a31a",
-    "zip": "web-2026.12.12.1828.zip",
-    "sha256": "b5057c335e744f8ead5cfe7b12eaaf1a722ca44058f1cf6632cc389f218df93e",
-    "tamanho": 831039
+    "zip": "web-2026.12.12.1931.zip",
+    "sha256": "7937613d869a76f78f8eeb94292e88e73116b0e8c0cc618dbdc24f978f4ffaea",
+    "tamanho": 835133
   },
   "apk": {
     "versao": "2026.12.12.1344",
